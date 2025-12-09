@@ -23,9 +23,9 @@
 
 ## 🚀 使用方法
 
-### 方式一：直接运行（推荐）
+### 方式一：直接运行（仅限windows系统）
 
-1.  在 `dist` 文件夹中找到 `DesktopPet.exe`。
+1.  在 `dist` 文件夹中找到 `Ringo Punch.exe`。
 2.  双击运行即可。
 
 ### 方式二：源码运行
@@ -67,6 +67,13 @@
 ```bash
 pyinstaller --noconsole --onefile --icon=icon.ico --add-data "resources;resources" --name DesktopPet --clean desktop_pet.py
 ```
+
+## 🙏 致谢
+
+特别感谢 Bilibili UP 主 **[YuNInono](https://space.bilibili.com/796838?spm_id_from=333.788.upinfo.head.click)** 提供的最初灵感和 GIF 素材。
+
+相关视频：
+*   [【进来奖励被椎名林檎打十秒钟】](https://www.bilibili.com/video/BV1eH4y13793/?share_source=copy_web&vd_source=eaeac9f48ff02c849d58460dfb19b3e3)
 
 ---
 
